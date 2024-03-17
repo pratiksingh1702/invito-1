@@ -7,8 +7,8 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "dev": "nodemon app.js",
-    "start": "node app.js"
+    "dev": "node init && nodemon app.js",
+    "start": "node init && node app.js"
   },
   "keywords": [],
   "author": "kallolkhatua2005@gmail.com",
